@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Matrix Diff Workbench",
+  "description": "Precision prompt builder, surgical unified git diff viewer, and Colab test runner for the 3x3 Matrix Pipeline workflow with Gemini 2.5 Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

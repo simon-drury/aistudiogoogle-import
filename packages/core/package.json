@@ -1,0 +1,21 @@
+{
+  "name": "@appraisal-whisperer/core",
+  "version": "1.0.0",
+  "description": "Pure standalone Systemic Functional Linguistics (SFL) Appraisal Agent Core",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "keywords": [
+    "sfl",
+    "appraisal-theory",
+    "linguistics",
+    "agent",
+    "nlp",
+    "standalone"
+  ],
+  "author": "Appraisal Whisperer Team",
+  "license": "MIT"
+}
